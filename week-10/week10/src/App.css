@@ -1,0 +1,59 @@
+/* ==========================================================================
+   GLOBAL UTILITY AND INTERACTIVE FOCUS STYLES
+   ========================================================================== */
+
+/* High-visibility focus indicators for accessible keyboard tabbing navigation */
+input:focus-visible,
+select:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #2563eb !important;
+  outline-offset: 3px !important;
+}
+
+/* Global viewport fallback structural alignment center panel */
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  padding: 2rem 1rem;
+}
+
+/* ==========================================================================
+   ANIMATION KEYFRAMES (ASYNC LOADING HANDLERS)
+   ========================================================================== */
+
+/* Rotates the status banner hourglass/spinner icon during delete actions */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Subtle breathing pulse effect for fallback authentication validation screens */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(0.95);
+  }
+}
+
+/* ==========================================================================
+   RESPONSIVE LAYOUT CLEANUP PANELS
+   ========================================================================== */
+@media (max-width: 768px) {
+  #center {
+    padding: 1.5rem 0.75rem;
+    gap: 1.25rem;
+  }
+}

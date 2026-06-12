@@ -1,0 +1,105 @@
+/* ==========================================================================
+   GLOBAL DESIGN VARIABLES & LUXURY ACCESSIBILITY THEME ENGINE
+   ========================================================================== */
+:root {
+  /* Elegant Light Mode System Token Map */
+  --text-muted: #475569;
+  --text-heading: #0f172a;
+  --bg-app: #f0fdf4; /* Clean aviation terminal mint hue canvas background */
+  --bg-card: #ffffff;
+  --border-line: #bbf7d0;
+  --shadow: 0 20px 25px -5px rgb(0 0 0 / 0.05), 0 8px 10px -6px rgb(0 0 0 / 0.05);
+  
+  /* System-Native Accessible Font Stacks */
+  --sans-font: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --mono-font: ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  font: 16px/1.5 var(--sans-font);
+  color-scheme: light dark;
+  color: var(--text-heading);
+  background-color: var(--bg-app);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Automatic Accessibility Dark Mode Map Override */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-muted: #94a3b8;
+    --text-heading: #f8fafc;
+    --bg-app: #0b1329; /* Deep luxury executive dark cockpit color theme canvas */
+    --bg-card: #131c35; /* Premium glass-pane panel boxes */
+    --border-line: #1e3a8a;
+    --shadow: 0 25px 50px -12px rgb(0 0 0 / 0.5);
+  }
+}
+
+/* ==========================================================================
+   BASE DOCUMENT RESET LAYER
+   ========================================================================== */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--bg-app);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Full Width Core Application Root Container Framework */
+#root {
+  width: 100%;
+  margin: 0 auto;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Universal Typography Scale Alignments */
+h1, h2, h3 {
+  font-family: var(--sans-font);
+  color: var(--text-heading);
+  font-weight: 800;
+  margin: 0;
+}
+
+h1 {
+  font-size: 2.75rem;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.75rem;
+  letter-spacing: -0.02em;
+}
+
+p {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Universal Code Utility Elements */
+code {
+  font-family: var(--mono-font);
+  font-size: 0.875rem;
+  padding: 0.2rem 0.4rem;
+  background-color: var(--border-line);
+  border-radius: 0.25rem;
+  color: var(--text-heading);
+}
+
+/* Responsive Viewport Sizing Checks */
+@media (max-width: 1024px) {
+  :root {
+    font-size: 15px;
+  }
+  h1 {
+    font-size: 2.25rem;
+  }
+}

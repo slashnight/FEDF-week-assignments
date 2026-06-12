@@ -1,0 +1,98 @@
+/* ==========================================================================
+   GLOBAL VIEWPORT LAYOUT & UTILITY STYLES
+   ========================================================================== */
+
+/* Universal element box configuration engine */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-family: var(--sans-font), Arial, sans-serif;
+  background-color: var(--bg-app);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* ==========================================================================
+   ACCESSIBLE INTERACTIVE COMPONENT INDICATORS
+   ========================================================================== */
+
+/* High-visibility focus glow effects for keyboard tabbing indicators */
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #0284c7 !important;
+  outline-offset: 4px !important;
+}
+
+/* Premium custom input control modules */
+input {
+  padding: 0.85rem 1.15rem;
+  width: 100%;
+  max-width: 100%;
+  border-radius: 0.625rem;
+  border: 1px solid var(--border-line);
+  background-color: var(--bg-app);
+  color: var(--text-heading);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.02);
+  transition: border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), 
+              box-shadow 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+              background-color 0.2s;
+}
+
+/* Input Selected Focus Glow Animations */
+input:focus {
+  border-color: #0284c7;
+  box-shadow: 0 0 0 4px rgb(2 132 199 / 0.15), inset 0 2px 4px 0 rgb(0 0 0 / 0.01);
+  background-color: var(--bg-card);
+  outline: none;
+}
+
+/* Premium navigation and form trigger action buttons */
+button {
+  padding: 0.85rem 1.75rem;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+  border-radius: 0.625rem;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  transition: background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), 
+              transform 0.1s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.2s;
+}
+
+/* Micro-interaction response on hover state channels */
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+/* Micro-interaction response on click press actions */
+button:active {
+  transform: translateY(1px) scale(0.98);
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05);
+}
+
+/* Disabled button safety states when fields processing */
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}

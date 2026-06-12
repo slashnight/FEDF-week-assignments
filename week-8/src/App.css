@@ -1,0 +1,103 @@
+/* 1. App Background Wrapper */
+.app-wrapper {
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* 2. Main Weather Container Card */
+.weather-container {
+  max-width: 450px;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  padding: 30px;
+  text-align: center;
+}
+
+.weather-container h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 25px;
+}
+
+/* 3. Interactive City Button Group */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.city-btn {
+  padding: 8px 14px;
+  background-color: #f8f9fa;
+  color: #495057;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.2s ease-in-out;
+}
+
+.city-btn:hover {
+  background-color: #e9ecef;
+  border-color: #ced4da;
+}
+
+/* 4. Active Highlight Selection State */
+.city-btn.active {
+  background-color: #007bff;
+  color: #ffffff;
+  border-color: #007bff;
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.2);
+}
+
+/* 5. Metrics Display Board Card */
+.weather-card {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #f1f3f5;
+  text-align: left;
+}
+
+.weather-card h3 {
+  margin-top: 0;
+  color: #007bff;
+  font-size: 18px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #e9ecef;
+  padding-bottom: 8px;
+}
+
+.weather-card p {
+  font-size: 15px;
+  color: #495057;
+  margin: 12px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* 6. Asynchronous State Fallbacks */
+.status-text {
+  font-size: 18px;
+  color: #6c757d;
+  font-weight: 500;
+  text-align: center;
+}
+
+.status-text.error {
+  color: #dc3545;
+  background-color: #f8d7da;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #f5c6cb;
+}

@@ -1,0 +1,74 @@
+/* ==========================================================================
+   GLOBAL DESIGN VARIABLES & THEME DEFINITIONS (SYSTEM ACCESSIBILITY)
+   ========================================================================== */
+:root {
+  /* Clean Light Theme Palette */
+  --text-muted: #64748b;
+  --text-heading: #0f172a;
+  --bg-app: #f8fafc;
+  --bg-card: #ffffff;
+  --border-line: #e2e8f0;
+  
+  /* Shared Typography Maps */
+  --sans-font: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --mono-font: ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  font: 16px/1.5 var(--sans-font);
+  color-scheme: light dark;
+  color: var(--text-heading);
+  background-color: var(--bg-app);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Automatic Accessibility Dark Mode Map Override */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-muted: #94a3b8;
+    --text-heading: #f8fafc;
+    --bg-app: #0f172a; /* Slate deep dark background */
+    --bg-card: #1e293b; /* Accent card layout surface */
+    --border-line: #334155;
+  }
+}
+
+/* ==========================================================================
+   ELEMENT BASE LAYER RESET
+   ========================================================================== */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--bg-app);
+}
+
+/* Main root container mapping layout boundaries */
+#root {
+  width: 100%;
+  margin: 0 auto;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Universal Typography Scale Rules */
+h1, h2, h3 {
+  font-family: var(--sans-font);
+  color: var(--text-heading);
+  margin: 0;
+}
+
+p {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Accessibility Highlight Elements */
+code {
+  font-family: var(--mono-font);
+  font-size: 0.875rem;
+  padding: 0.2rem 0.4rem;
+  background-color: var(--border-line);
+  border-radius: 0.25rem;
+  color: var(--text-heading);
+}
